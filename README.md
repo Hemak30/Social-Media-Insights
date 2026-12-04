@@ -1,6 +1,4 @@
 # Social-Media-Insights
-<img width="635" height="357" alt="image" src="https://github.com/user-attachments/assets/4c38d7f7-5394-4bc4-b236-7444558cc2d2" />
-
 🚀 Turning Social Media Data into Meaningful Insights!
 
 Excited to share my latest project – Social Media Analytics Dashboard, developed using Microsoft Power BI! 📊
@@ -8,6 +6,9 @@ Excited to share my latest project – Social Media Analytics Dashboard, develop
 Social media is more than just likes and comments. Behind every interaction, there is valuable data waiting to be explored.
 
 Through this project, I transformed social media data into an interactive dashboard to understand audience engagement and platform performance.
+<center>
+<img width="635" height="357" alt="image" src="https://github.com/user-attachments/assets/4c38d7f7-5394-4bc4-b236-7444558cc2d2" />
+</center>
 
 ✨ What does this dashboard reveal?
 
